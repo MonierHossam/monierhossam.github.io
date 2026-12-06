@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Lets CSS hide reveal-on-scroll content only when JavaScript is running,
+      // so the prerendered HTML is fully readable without it.
+      document.documentElement.classList.add('js');
+    </script>
+    <!-- Google tag (gtag.js) with Consent Mode v2.
+         Defaults: denied in the EEA, UK and Switzerland until the visitor
+         chooses in the banner (src/components/ConsentBanner.tsx), granted
+         elsewhere. A stored choice is re-applied before any config call.
+         SPA pageviews are sent by usePageTracking, so the automatic page_view
+         is disabled to avoid double counting. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+        region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+        wait_for_update: 500
+      });
+      gtag('consent', 'default', {
+        ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'
+      });
+      try {
+        var mhConsent = window.localStorage.getItem('mh_consent_v1');
+        if (mhConsent === 'granted' || mhConsent === 'denied') {
+          gtag('consent', 'update', { ad_storage: mhConsent, ad_user_data: mhConsent, ad_personalization: mhConsent, analytics_storage: mhConsent });
+        }
+      } catch (e) { /* storage blocked: keep defaults */ }
+      gtag('set', 'ads_data_redaction', true);
+      gtag('js', new Date());
+      gtag('config', 'G-45HBB7WXGF', { send_page_view: false });
+      gtag('config', 'AW-17635379854');
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-45HBB7WXGF"></script>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="256x256" href="/imgs/favicon.png" />
+    <link rel="apple-touch-icon" href="/imgs/favicon.png" />
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+    <meta name="theme-color" content="#F4F6FB" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <!-- Defaults for the dev server. Production pages get their own title,
+         description, canonical, hreflang, Open Graph and JSON-LD from
+         react-helmet-async at build time (scripts/postbuild-routes.mjs). -->
+    <meta name="author" content="Monier Hossam" />
+
+    <!-- Fonts: Space Grotesk (display), Hanken Grotesk (body), JetBrains Mono (mono) + Cairo (Arabic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Site-wide JSON-LD. Page-specific schema (Service, FAQPage, Article,
+         BreadcrumbList) is added per page through src/components/Seo.tsx. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://monierhossam.com/#person",
+      "name": "Monier Hossam",
+      "jobTitle": "Senior Unity Developer",
+      "description": "Senior Unity developer for game studios. Photon Fusion multiplayer, PlayFab and LiveOps backends, Meta Quest VR and Arabic RTL localization. Contributed to Football Manager 2026 and delivered 50+ client projects.",
+      "url": "https://monierhossam.com/",
+      "image": "https://monierhossam.com/imgs/monier.jpg",
+      "email": "monier.developer@gmail.com",
+      "telephone": "+201024568636",
+      "address": { "@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Greenwich" },
+      "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "AWS Certified Cloud Practitioner" },
+      "sameAs": [
+        "https://www.linkedin.com/in/monier-hossam-64a3a8159",
+        "https://github.com/MonierHossam",
+        "https://www.upwork.com/fl/~01c2d3277bbab78dcb",
+        "https://www.credly.com/users/monier-hossam/badges"
+      ],
+      "worksFor": { "@type": "Organization", "name": "Mind Invaders Games" },
+      "knowsLanguage": ["en", "ar"],
+      "knowsAbout": ["Unity", "C#", "Photon Fusion", "Multiplayer game development", "PlayFab", "LiveOps", "Meta Quest", "VR development", "Arabic localization", "RTL user interfaces", "WebGL", "Mobile game development"]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://monierhossam.com/#website",
+      "name": "Monier Hossam",
+      "url": "https://monierhossam.com/",
+      "publisher": { "@id": "https://monierhossam.com/#person" }
+    }
+    </script>
+    <script type="module" crossorigin src="/assets/index-CKv_6mbB.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BGOHSgKn.css">
+      <title data-rh="true">سياسة الخصوصية | منير حسام</title>
+    <meta data-rh="true" name="description" content="كيف يتعامل موقع monierhossam.com مع التحليلات وملفات تعريف الارتباط ونماذج التواصل."/><meta data-rh="true" property="og:type" content="website"/><meta data-rh="true" property="og:site_name" content="Monier Hossam"/><meta data-rh="true" property="og:url" content="https://monierhossam.com/ar/privacy/"/><meta data-rh="true" property="og:title" content="سياسة الخصوصية | منير حسام"/><meta data-rh="true" property="og:description" content="كيف يتعامل موقع monierhossam.com مع التحليلات وملفات تعريف الارتباط ونماذج التواصل."/><meta data-rh="true" property="og:image" content="https://monierhossam.com/imgs/monier.jpg"/><meta data-rh="true" property="og:image:alt" content="سياسة الخصوصية | منير حسام"/><meta data-rh="true" property="og:locale" content="ar_EG"/><meta data-rh="true" property="og:locale:alternate" content="en_US"/><meta data-rh="true" name="twitter:card" content="summary_large_image"/><meta data-rh="true" name="twitter:title" content="سياسة الخصوصية | منير حسام"/><meta data-rh="true" name="twitter:description" content="كيف يتعامل موقع monierhossam.com مع التحليلات وملفات تعريف الارتباط ونماذج التواصل."/><meta data-rh="true" name="twitter:image" content="https://monierhossam.com/imgs/monier.jpg"/>
+    <link data-rh="true" rel="canonical" href="https://monierhossam.com/ar/privacy/"/><link data-rh="true" rel="alternate" hrefLang="en" href="https://monierhossam.com/privacy/"/><link data-rh="true" rel="alternate" hrefLang="ar" href="https://monierhossam.com/ar/privacy/"/><link data-rh="true" rel="alternate" hrefLang="x-default" href="https://monierhossam.com/privacy/"/>
+  </head>
+
+  <body>
+    <div id="root"><!--$--><div class="fg" lang="en" dir="ltr"><div class="fg-atmo" data-anim="true" aria-hidden="true"><div class="fg-atmo__glow-a" data-anim="true"></div><div class="fg-atmo__glow-b" data-anim="true"></div><div class="fg-atmo__grid" data-anim="true"></div><div class="fg-atmo__scan" data-anim="true"></div><div class="fg-atmo__vignette"></div></div><nav class="fg-nav"><div class="fg-nav__inner"><a href="/ar/" class="fg-logo" aria-label="Monier Hossam, home"><span class="fg-logo__mark">MH</span><span style="display:flex;flex-direction:column"><span class="fg-logo__name" dir="ltr">Monier Hossam</span><span class="fg-logo__tag" dir="ltr">Unity · C# · VR</span></span></a><div class="fg-navlinks"><a href="/ar/#work" class="fg-navlink">الأعمال</a><a href="/ar/#services" class="fg-navlink">الخدمات</a><a href="/ar/#experience" class="fg-navlink">الخبرة</a><a class="fg-navlink" href="/work/">دراسات الحالة</a><a class="fg-navlink" href="/ar/tools/">الأدوات</a><button class="fg-iconbtn" aria-label="Switch to English"><span lang="en">EN</span></button><a class="fg-nav__cta" href="/ar/hire/"><span class="fg-dot"></span><span>وظّفني</span></a></div><button class="fg-burger" aria-label="Open menu" aria-expanded="false" aria-controls="fg-mobilemenu"><span style="display:block;width:18px;height:11px;position:relative"><span style="position:absolute;top:0;left:0;width:18px;height:1.6px;background:currentColor"></span><span style="position:absolute;top:5px;left:0;width:18px;height:1.6px;background:currentColor"></span><span style="position:absolute;top:10px;left:0;width:12px;height:1.6px;background:currentColor"></span></span></button></div></nav><main><section class="fg-section fg-pagehero"><nav class="fg-crumbs fg-reveal" aria-label="مسار التنقل"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><span aria-current="page">سياسة الخصوصية</span></nav><div class="fg-kicker fg-reveal">الخصوصية</div><h1 class="fg-pagehero__h fg-reveal">سياسة الخصوصية</h1><p class="fg-sub fg-pagehero__lead fg-reveal">آخر تحديث: 6 ديسمبر 2026. توضح هذه الصفحة البيانات التي يجمعها موقع monierhossam.com وكيفية استخدامها.</p></section><section class="fg-section fg-section--tight" style="padding-top:0"><article class="fg-prose" style="max-width:70ch"><h2>1. التحليلات وملفات تعريف الارتباط</h2><p>يستخدم هذا الموقع <strong>Google Analytics 4</strong> ووسم تحويلات <strong>Google Ads</strong> لفهم الصفحات التي تساعد الزوار وقياس استفسارات المشاريع. بالنسبة للزوار في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا، تبقى ملفات التحليلات والإعلانات مرفوضة افتراضيًا عبر Google Consent Mode v2 حتى تختار القبول في شريط الخصوصية. يُحفظ اختيارك محليًا في المتصفح (<code>mh_consent_v1</code>) ويمكنك تغييره في أي وقت بمسح بيانات الموقع.</p><h2>2. نماذج طلبات المشاريع (EmailJS)</h2><p>عند إرسال نموذج تواصل أو توظيف، تُرسل البيانات التي تدخلها (الاسم، البريد الإلكتروني، نوع المشروع، الميزانية، الإطار الزمني، تفاصيل المشروع، ورقم واتساب اختياريًا) مع بيانات مصدر الزيارة (UTM / GCLID من <code>sessionStorage</code>) عبر خدمة <strong>EmailJS</strong> لتصل إلى بريدي الإلكتروني للرد على طلبك فقط. لا يتم بيع بياناتك أو مشاركتها لأغراض تسويقية.</p><h2>3. أداة Sprite Sheet Toolkit</h2><p>تعمل أداة تقطيع أوراق السبرايت بالكامل داخل متصفحك. لا يتم رفع أي صور إلى أي خادم.</p><h2>4. التواصل وحذف البيانات</h2><p>لأي سؤال أو لطلب حذف بيانات استفسار سابق، راسلني على<!-- --> <a href="mailto:monier.developer@gmail.com" dir="ltr">monier.developer@gmail.com</a>.</p></article></section></main><footer class="fg-footer" style="flex-direction:column;align-items:stretch;gap:20px"><nav aria-label="Site" style="display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center"><a href="/ar/hire/">وظّف مطور Unity أول</a><a href="/ar/for-studios/">مطور Unity للاستوديوهات</a><a href="/work/">دراسات الحالة</a><a href="/ar/tools/">أدوات تطوير الألعاب</a><a href="/Monier%20Hossam%20CV.pdf" target="_blank" rel="noopener noreferrer">تحميل السيرة الذاتية</a><a href="/ar/privacy/">سياسة الخصوصية</a></nav><nav aria-label="خدمات متخصصة" style="display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center" dir="ltr"><a href="/photon-fusion-developer/">Photon Fusion multiplayer</a><a href="/playfab-developer/">PlayFab backend and LiveOps</a><a href="/unity-vr-developer/">Meta Quest VR development</a><a href="/unity-arabic-localization/">Arabic RTL localization</a><a href="/playfab-cloudscript-azure-functions/">PlayFab CloudScript and Azure Functions</a><a href="/playfab-economy-developer/">PlayFab Economy and in app purchases</a></nav><div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px"><span>© 2026 منير حسام · مطوّر Unity أول</span><a href="#root">العودة للأعلى<!-- --> ↑</a></div></footer><a class="fg-wafab" data-anim="true" href="https://wa.me/201024568636?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D9%85%D9%86%D9%8A%D8%B1%D8%8C%20%D8%A3%D9%88%D8%AF%20%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%20%D9%84%D8%B9%D8%A8%D8%A9." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="Chat on WhatsApp"><svg width="30" height="30" viewBox="0 0 32 32" fill="#fff" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M16.04 4C9.86 4 4.84 9.02 4.84 15.2c0 2.13.6 4.12 1.64 5.82L4.5 28l7.16-1.94c1.34.73 2.84 1.12 4.38 1.12h.01c6.18 0 11.2-5.02 11.2-11.2 0-2.99-1.16-5.8-3.28-7.92A11.13 11.13 0 0 0 16.04 4Zm0 2.04c2.45 0 4.75.96 6.48 2.69a9.1 9.1 0 0 1 2.69 6.47c0 5.06-4.12 9.16-9.18 9.16-1.5 0-2.98-.4-4.28-1.13l-.3-.18-3.18.84.85-3.1-.2-.32a9.06 9.06 0 0 1-1.39-4.82c0-5.05 4.11-9.16 9.16-9.16Zm-3.96 4.74c-.18 0-.48.07-.73.34-.25.27-.96.94-.96 2.3 0 1.35.99 2.66 1.12 2.84.14.18 1.93 2.95 4.68 4.13.65.28 1.16.45 1.56.58.65.21 1.25.18 1.72.11.52-.08 1.61-.66 1.84-1.3.23-.64.23-1.18.16-1.3-.07-.11-.25-.18-.52-.32-.27-.13-1.61-.79-1.86-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.14-.42-2.17-1.34-.8-.72-1.34-1.6-1.5-1.87-.16-.27-.02-.42.12-.55.12-.12.27-.32.41-.48.13-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.6-1.49-.84-2.04-.22-.53-.44-.46-.61-.46l-.52-.01Z"></path></svg></a></div><!--/$--></div>
+  </body>
+</html>

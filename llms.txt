@@ -1,0 +1,35 @@
+# Monier Hossam — Senior Unity Developer (Multiplayer, PlayFab, VR & Arabic RTL)
+
+> Senior Unity & C# developer available for contract work, studio team extension (up to 25 hrs/week), and technical consulting worldwide. Based in Cairo, Egypt (UTC+2, full workday overlap with Europe and GCC, morning overlap with US East Coast). Contributor to Football Manager 2026 (Sports Interactive / SEGA), Top Rated Plus on Upwork with 100% Job Success across 50+ shipped client projects, and creator of PlayFab Hub on the Unity Asset Store.
+
+## Core Specialties (Hire / Specialist Pages)
+- [Hire Monier Hossam](https://monierhossam.com/hire/) ([العربية](https://monierhossam.com/ar/hire/)) — Fixed-scope milestones, team extension, or technical consulting; reply within 1 business day.
+- [For Game Studios](https://monierhossam.com/for-studios/) ([العربية](https://monierhossam.com/ar/for-studios/)) — Direct senior Unity engineering inside Git/Perforce pipelines.
+- [Photon Fusion 2 Developer](https://monierhossam.com/photon-fusion-developer/) — Netcode architecture, host/shared/server topology, lag compensation, PUN 2 → Fusion 2 migration, FishNet, matchmaking.
+- [PlayFab Developer for Unity](https://monierhossam.com/playfab-developer/) — Authentication, cloud saves, Economy v1 & v2, Unity IAP receipt validation, leaderboards, LiveOps, analytics.
+- [PlayFab Economy v2 & Unity IAP Developer](https://monierhossam.com/playfab-economy-developer/) — Safe Economy v1-to-v2 migrations, high-concurrency catalogs, inventories, stores, server-validated IAP.
+- [PlayFab CloudScript & Azure Functions Developer](https://monierhossam.com/playfab-cloudscript-azure-functions/) — Server-authoritative game logic, anti-cheat reward validation, C# Azure Functions, WebGL third-party API bridges.
+- [Unity VR Developer (Meta Quest 2 & 3)](https://monierhossam.com/unity-vr-developer/) — Standalone OpenXR training simulations, hand tracking, multiplayer Photon VR, steady Quest frame rates.
+- [Unity Arabic Localization & RTL UI Developer](https://monierhossam.com/unity-arabic-localization/) ([العربية](https://monierhossam.com/ar/unity-arabic-localization/)) — Production Arabic RTL text shaping, BiDi strings, mirrored layouts in Unity UI Toolkit & TextMeshPro (Football Manager 2026 credit).
+
+## Shipped Case Studies
+- [All Case Studies](https://monierhossam.com/work/)
+- [Football Manager 2026 — Arabic RTL Localization (Sports Interactive / SEGA)](https://monierhossam.com/work/football-manager-2026-arabic-rtl/)
+- [PlayFab Hub for Unity — Unity Asset Store Package](https://monierhossam.com/work/playfab-hub-unity-toolkit/)
+- [Block Battle Online — Real-Time Photon Fusion & PlayFab Multiplayer (50K+ Downloads)](https://monierhossam.com/work/block-battle-online-multiplayer/)
+- [VR Cybersecurity Training — Meta Quest 2 Multiplayer Showcased at GISEC Global Dubai](https://monierhossam.com/work/vr-cybersecurity-training-gisec/)
+- [Phishing Awareness Game — Unity WebGL & PlayFab](https://monierhossam.com/work/phishing-awareness-webgl-playfab/)
+- [Rutgers University Language Learning Games — Repeat Client Unity WebGL & PlayFab](https://monierhossam.com/work/rutgers-language-learning-game/)
+- [PlayFab Backend for Unity WebGL Beta Launch](https://monierhossam.com/work/playfab-backend-webgl-beta-launch/)
+- [Twitter Login in Unity WebGL via PlayFab CloudScript & Azure Functions](https://monierhossam.com/work/playfab-twitter-login-azure-functions/)
+
+## Developer Tools
+- [Game Dev Tools](https://monierhossam.com/tools/) ([العربية](https://monierhossam.com/ar/tools/))
+- [Sprite Sheet Toolkit (Free Browser App — No Upload)](https://monierhossam.com/tools/sprite-sheet-toolkit/) — Sprite sheet slicer/cutter, background remover, CV icon detector, and browser image editor with Unity layout JSON export.
+
+## Engagement Models & Contact
+- **Technical Audit / Rescue:** 1–2 weeks (fixed fee)
+- **Fixed-Scope Milestone:** 2–8 weeks (per milestone; budgets from $3k–$30k+)
+- **Team Extension:** 1–6+ months, up to 25 hrs/week (monthly retainer)
+- **Contact:** monier.developer@gmail.com | https://monierhossam.com/hire/ | WhatsApp: +20 102 456 8636
+- **Verified Profiles:** Upwork Top Rated Plus (100% JSS) | AWS Certified Cloud Practitioner | GitHub @MonierHossam
