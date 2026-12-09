@@ -1,6 +1,6 @@
 # Monier Hossam — Lead Unity & PlayFab Developer (Multiplayer, Backend Architecture, VR & Arabic RTL)
 
-> Lead Unity & PlayFab developer (Senior Unity & C# engineer) available for direct studio contracts (part-time or full-time, 20–40 hrs/week), fixed-scope MVP builds, and backend architecture consulting worldwide. Based in Cairo, Egypt (UTC+2, full workday overlap with UK, Europe and GCC; morning overlap with US East Coast). Contributor to Football Manager 2026 (Sports Interactive / SEGA), Top Rated Plus on Upwork with 100% Job Success across 50+ shipped client projects, and creator of PlayFab Hub on the Unity Asset Store.
+> Lead Unity & PlayFab developer (Senior Unity & C# engineer) available for direct studio contracts (part-time or full-time, 20–40 hrs/week), fixed-scope MVP builds, and backend architecture consulting worldwide. Based in Cairo, Egypt (UTC+2, full workday overlap with UK, Europe and GCC; morning overlap with US East Coast). Contributor to Football Manager 2026 (Sports Interactive / SEGA), Top Rated Plus on Upwork with 100% Job Success across 50+ shipped client projects, and creator of PlayFab Hub, an internal Unity PlayFab framework and Editor Admin Hub.
 
 ## Core Specialties (Hire / Specialist Pages)
 - [Hire Monier Hossam](https://monierhossam.com/hire/) ([العربية](https://monierhossam.com/ar/hire/)) — Direct contracts (day rate or milestone), studio team extension, or technical consulting; reply within 1 business day.
@@ -16,7 +16,7 @@
 ## Shipped Case Studies
 - [All Case Studies](https://monierhossam.com/work/)
 - [Football Manager 2026 — Arabic RTL Localization (Sports Interactive / SEGA)](https://monierhossam.com/work/football-manager-2026-arabic-rtl/)
-- [PlayFab Hub for Unity — Unity Asset Store Package](https://monierhossam.com/work/playfab-hub-unity-toolkit/)
+- [PlayFab Hub for Unity — Internal Studio Framework & Editor Admin Hub](https://monierhossam.com/work/playfab-hub-unity-toolkit/)
 - [Block Battle Online — Real-Time Photon Fusion & PlayFab Multiplayer (50K+ Downloads)](https://monierhossam.com/work/block-battle-online-multiplayer/)
 - [VR Cybersecurity Training — Meta Quest 2 Multiplayer Showcased at GISEC Global Dubai](https://monierhossam.com/work/vr-cybersecurity-training-gisec/)
 - [Phishing Awareness Game — Unity WebGL & PlayFab](https://monierhossam.com/work/phishing-awareness-webgl-playfab/)
