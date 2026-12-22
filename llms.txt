@@ -1,15 +1,15 @@
 # Monier Hossam — Lead Unity & PlayFab Developer (Multiplayer, Backend Architecture, VR & Arabic RTL)
 
-> Lead Unity & PlayFab developer (Senior Unity & C# engineer) available for direct studio contracts (part-time or full-time, 20–40 hrs/week), fixed-scope MVP builds, and backend architecture consulting worldwide. Based in Cairo, Egypt (UTC+2, full workday overlap with UK, Europe and GCC; morning overlap with US East Coast). Contributor to Football Manager 2026 (Sports Interactive / SEGA), Top Rated Plus on Upwork with 100% Job Success across 50+ shipped client projects, and creator of PlayFab Hub, an internal Unity PlayFab framework and Editor Admin Hub.
+> Direct senior Unity & PlayFab developer (Lead Unity & C# engineer — no agency overhead) available for solo founders and game studios worldwide. Based in Cairo, Egypt (UTC+2, full workday overlap with Germany/EU CET, UK and GCC; morning overlap with US East Coast). GDPR-friendly EU dedicated server options, mutual NDA, and clean source code handover. Contributor to Football Manager 2026 (Sports Interactive / SEGA), Top Rated Plus on Upwork with 100% Job Success across 50+ shipped client projects, and creator of PlayFab Hub, an internal Unity PlayFab framework and Editor Admin Hub.
 
 ## Core Specialties (Hire / Specialist Pages)
 - [Hire Monier Hossam](https://monierhossam.com/hire/) ([العربية](https://monierhossam.com/ar/hire/)) — Direct contracts (day rate or milestone), studio team extension, or technical consulting; reply within 1 business day.
 - [For Game Studios](https://monierhossam.com/for-studios/) ([العربية](https://monierhossam.com/ar/for-studios/)) — Direct Lead/Senior Unity & PlayFab engineering inside Git/Perforce pipelines for UK, EU, US and MENA studios.
 - [PlayFab Developer for Unity](https://monierhossam.com/playfab-developer/) — Authentication (Game Center, Google Play Games, Sign in with Apple, silent guest linking), Read-Only cloud saves, Economy v2 & Unity IAP receipt validation, leaderboards, LiveOps, C# Azure Functions, and Firebase hybrid setups.
-- [PlayFab Backend Audit & MVP Architecture Consultant](https://monierhossam.com/playfab-backend-audit/) — 3–5 day discovery & architecture blueprint for studios evaluating PlayFab vs. custom backend or Firebase hybrid, decoupling internal studio APIs from PlayFab, Azure Blob/CDN hosting, metering optimization, and 4–6 week mobile/VR MVP delivery.
+- [PlayFab Backend, Analytics & Data Tracking Audit](https://monierhossam.com/playfab-backend-audit/) — Technical audits for PlayFab architecture, game analytics, event & data tracking, and custom analytics backend design/implementation (plus PlayFab vs. custom server splits, Firebase hybrids, Azure Functions, and metering optimization).
 - [PlayFab Economy v2 & Unity IAP Developer](https://monierhossam.com/playfab-economy-developer/) — Safe Economy v1-to-v2 migrations, high-concurrency catalogs, virtual currencies, inventories, stores, rewarded-ad ledger alignment, and server-validated Apple/Google IAP.
 - [PlayFab CloudScript & Azure Functions Developer](https://monierhossam.com/playfab-cloudscript-azure-functions/) — Server-authoritative game logic, idempotent reward & progression validation, C# Azure Functions, and WebGL third-party API bridges.
-- [Photon Fusion 2 Developer](https://monierhossam.com/photon-fusion-developer/) — Netcode architecture, host/shared/server topology, lag compensation, PUN 2 → Fusion 2 migration, FishNet, matchmaking.
+- [Photon Fusion 2 & FishNet Developer](https://monierhossam.com/photon-fusion-developer/) — Dedicated server-authoritative netcode architecture, FishNet, Photon Fusion 2 host/shared/server topology, reconnect handling, anti-tamper input validation, Android/iOS crossplay, lag compensation, PUN 2 → Fusion 2 migration, matchmaking, and GDPR-friendly EU hosting.
 - [Unity VR Developer (Meta Quest 2 & 3)](https://monierhossam.com/unity-vr-developer/) — Standalone OpenXR training simulations, hand tracking, multiplayer Photon VR, steady Quest frame rates.
 - [Unity Arabic Localization & RTL UI Developer](https://monierhossam.com/unity-arabic-localization/) ([العربية](https://monierhossam.com/ar/unity-arabic-localization/)) — Production Arabic RTL text shaping, BiDi strings, mirrored layouts in Unity UI Toolkit & TextMeshPro (Football Manager 2026 credit).
 
@@ -29,8 +29,9 @@
 - [Sprite Sheet Toolkit (Free Browser App — No Upload)](https://monierhossam.com/tools/sprite-sheet-toolkit/) — Sprite sheet slicer/cutter, background remover, CV icon detector, and browser image editor with Unity layout JSON export.
 
 ## Engagement Models & Contact
-- **Discovery & Architecture Blueprint:** 3–5 days (fixed fee or day rate) — scope audit, PlayFab vs. custom backend split, and sprint plan
-- **Fixed-Scope Milestone / MVP Build:** 2–8 weeks (per milestone; budgets from $3k–$30k+)
-- **Direct Studio Contract / Team Extension:** 1–6+ months, part-time or full-time (20–40 hrs/week), day rate or monthly retainer, invoiced via Wise / bank transfer (USD or GBP) or Upwork
-- **Contact:** monier.developer@gmail.com | https://monierhossam.com/hire/ | WhatsApp: +20 102 456 8636
+- **Technical Discovery & Architecture Audit:** Focused review of scope, asset/template reuse, netcode topology, licensing and recurring hosting costs before committing to full production
+- **Fixed-Scope Milestone / Prototype / MVP Build:** Scoped and quoted individually after reviewing requirements, delivered in verifiable milestones with full documentation and acceptance testing
+- **Direct Studio Contract / Team Extension:** Part-time or full-time remote engineering inside your Git/Perforce repo, invoiced directly in USD, EUR or GBP via Wise / bank transfer or through Upwork
+- **EU / Germany Readiness:** Full CET/UTC+1 workday overlap, written communication welcome, mutual NDA, and EU-region dedicated server deployments (e.g., Germany/EU cloud nodes)
+- **Contact:** monier.developer@gmail.com | https://monierhossam.com/hire/ | WhatsApp: +20 102 456 8636 (reply within 1 business day)
 - **Verified Profiles:** Upwork Top Rated Plus (100% JSS) | AWS Certified Cloud Practitioner | GitHub @MonierHossam
